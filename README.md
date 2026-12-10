@@ -30,7 +30,8 @@ A seção é apresentada como **Nossas plataformas**, com blocos abertos sobre a
 As imagens são cópias diretas dos arquivos usados pelos aplicativos, sem redesenho ou alteração de cores:
 
 - `img/vumborala-oficial.png`: `vumboraLA/packages/shared/assets/images/passenger_mark.png`.
-- `img/vumborala-motorista-oficial.png`: `vumboraLA/packages/shared/assets/images/driver_mark.png`.
+- `img/vumborala-motorista-oficial.png`: cópia direta de `repositorios/vumborala/packages/shared/assets/images/driver_mark.png`, na identidade vermelha aprovada em 10/12/2026, com V branco. A URL no HTML tem revisão própria para renovar o cache.
+- `img/vumborala-motorista.png`: ícone vermelho de instalação, copiado de `repositorios/vumborala/apps/driver_app/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png`.
 - `img/vumborala-logo-oficial.png`: `vumboraLA/packages/shared/assets/images/logo_horizontal.png`.
 - `img/hubgamers-enviado.png`: arquivo `hub_gamers_mark.png` enviado pelo usuário, copiado sem alterações.
 - `img/storeapps-logo-oficial.jpeg`: logo horizontal enviado pelo usuário em `WhatsApp Image 2026-08-27 at 11.14.01.jpeg`.
